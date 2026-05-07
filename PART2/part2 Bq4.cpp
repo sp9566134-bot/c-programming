@@ -1,0 +1,23 @@
+#include<iostream>
+
+using namespace std;
+
+int main(){
+    char ch;
+    cout<<"enter a character:";
+    cin>>ch;
+    if(ch >='A' && ch <= 'Z'){
+        cout<<"uppercase character"<<endl;
+    }
+    else if(ch >= 'a' && ch <= 'z'){
+        cout<<"lowercase character"<<endl;
+    }
+    else if(ch >= '0' && ch <= '9'){
+        cout<<"digit character"<<endl;
+    }
+    else {
+        cout<<"special character";
+    }
+    return 0;
+
+}
